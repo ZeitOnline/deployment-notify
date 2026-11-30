@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.13.1](https://github.com/ZeitOnline/deployment-notify/compare/1.13.0...1.13.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* update jira url after it moved ([5a5621c](https://github.com/ZeitOnline/deployment-notify/commit/5a5621ca0f7af955dcdc0e62c0183264fec21e3c))
+
 ## 1.13.0 (2026-01-08)
 
 - Implement gha-workflow command to send repository_dispatch event to GHA (gha)
